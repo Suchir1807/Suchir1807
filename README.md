@@ -11,7 +11,7 @@
 - 🚀 I build projects at hackathons and ideathons
 - 🌱 Currently learning: Python, DSA, web development, and building with AI APIs
 - 🤝 Open to collaborating on hackathon teams and open-source
-- 📫 Reach me: your@email.com
+- 📫 Reach me: suchir.divakar@gmail.com
 
 ## 🛠️ Tech stack
 ![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=white)
@@ -44,7 +44,7 @@
 </div>
 
 ## 🌐 Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suchir-d-b33b35437)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:suchir.divakar@gmail.com)
 
 <div align="center">
