@@ -1,15 +1,15 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Your%20Name&fontSize=40&fontColor=ffffff)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Suchir%20D&fontSize=40&fontColor=ffffff)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=CS+student+from+Bengaluru;Hackathon+%26+ideathon+builder;Full-stack+%2B+AI+projects)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=550&lines=AIML+student+at+BNMIT;Hackathon+%26+ideathon+builder;Full-stack+%2B+AI+projects)](https://git.io/typing-svg)
 
 </div>
 
 ## 👋 About me
-- 🎓 College student in Bengaluru
+- 🎓 1st semester AIML student at **BNM Institute of Technology**, Bengaluru
 - 🚀 I build projects at hackathons and ideathons
-- 🌱 Currently learning: system design, DSA, and building with AI APIs
+- 🌱 Currently learning: Python, DSA, web development, and building with AI APIs
 - 🤝 Open to collaborating on hackathon teams and open-source
 - 📫 Reach me: your@email.com
 
@@ -36,10 +36,10 @@
 ## 📊 GitHub stats
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+![Stats](https://github-readme-stats.vercel.app/api?username=Suchir1807&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Suchir1807&layout=compact&theme=tokyonight)
 
-![Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight)
+![Streak](https://streak-stats.demolab.com?user=Suchir1807&theme=tokyonight)
 
 </div>
 
